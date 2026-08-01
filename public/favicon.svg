@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#093C5D"/>
+      <stop offset="0.6" stop-color="#3B7597"/>
+      <stop offset="1" stop-color="#6FD1D7"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#E7EEF2"/>
+  <text x="32" y="42" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800" text-anchor="middle" fill="url(#g)">MH</text>
+</svg>
